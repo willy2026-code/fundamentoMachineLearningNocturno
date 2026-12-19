@@ -1,0 +1,3 @@
+,modelo,proveedor,respuesta_s,manual_s,correctos,CPU_reposo_pct,RAM_reposo_GB,CPU_max_pct,RAM_max_GB,correcciones,caracteres,tokens_estimados,tokens_s,funcionalidad_pct,fallo_pct,total_s
+Ollama,,,,,,,,,,,,,,,,
+OpenCode,,,,,,,,,,,,,,,,
