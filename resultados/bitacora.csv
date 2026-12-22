@@ -1,0 +1,13 @@
+accion,cantidad
+Duplicados exactos retirados,0
+Fechas no interpretables,0
+precio no positivo o ausente,11
+ID ausente o repetido,0
+anfitrion ausente,0
+noches invalidas,0
+reseñas invalidas,0
+disponibilidad invalida,0
+coordenadas invalidas,0
+cantidad anuncios invalida,0
+tasa negativa,0
+Tasa imputada a cero sin reseñas,10051

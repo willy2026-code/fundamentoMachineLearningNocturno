@@ -1,0 +1,12 @@
+id,precio no positivo o ausente,ID ausente o repetido,anfitrion ausente,noches invalidas,reseñas invalidas,disponibilidad invalida,coordenadas invalidas,cantidad anuncios invalida,tasa negativa
+18750597,True,False,False,False,False,False,False,False,False
+20333471,True,False,False,False,False,False,False,False,False
+20523843,True,False,False,False,False,False,False,False,False
+20608117,True,False,False,False,False,False,False,False,False
+20624541,True,False,False,False,False,False,False,False,False
+20639628,True,False,False,False,False,False,False,False,False
+20639792,True,False,False,False,False,False,False,False,False
+20639914,True,False,False,False,False,False,False,False,False
+20933849,True,False,False,False,False,False,False,False,False
+21291569,True,False,False,False,False,False,False,False,False
+21304320,True,False,False,False,False,False,False,False,False

@@ -1,0 +1,24 @@
+﻿Variable,Tipo esperado,Significado,Tratamiento propuesto
+id,entero,Identificador del anuncio,Clave; excluir del modelo
+name,texto,Nombre del anuncio,Excluir del CSV analítico por privacidad y texto libre
+host_id,entero,Identificador del anfitrión,Conservar para auditoría y separación por grupos; no predictor
+host_name,texto,Nombre del anfitrión,Excluir del CSV analítico por privacidad
+neighbourhood_group,categoría,Distrito,Limpiar espacios; codificación one-hot
+neighbourhood,categoría,Barrio,Limpiar espacios; codificación one-hot
+latitude,decimal,Latitud en grados,Validar rango; excluir del modelo inicial por privacidad
+longitude,decimal,Longitud en grados,Validar rango; excluir del modelo inicial por privacidad
+room_type,categoría,Tipo de alojamiento,Limpiar espacios; codificación one-hot
+price,entero,"Precio por noche, USD",Objetivo; excluir precios no positivos de conjunto analítico
+minimum_nights,entero,Estancia mínima en noches,Validar positivo; marcar extremos IQR
+number_of_reviews,entero,Total de reseñas,Validar no negativo; predictor opcional
+last_review,fecha,Fecha de última reseña,Convertir a fecha; conservar ausencia estructural
+reviews_per_month,decimal,Reseñas por mes,Cero solo si no existen reseñas; otras ausencias se conservan
+calculated_host_listings_count,entero,Anuncios del anfitrión,Validar positivo; predictor
+availability_365,entero,Días disponibles en el horizonte de 365 días,Validar 0–365; no equivale a ocupación
+sin_resenas,booleano,Indicador de cero reseñas,Derivada de number_of_reviews
+price_atipico_IQR,booleano,Indicador de valor fuera de límites IQR,Conservar; indicador descriptivo no predictor
+minimum_nights_atipico_IQR,booleano,Indicador de valor fuera de límites IQR,Conservar; indicador descriptivo no predictor
+number_of_reviews_atipico_IQR,booleano,Indicador de valor fuera de límites IQR,Conservar; indicador descriptivo no predictor
+reviews_per_month_atipico_IQR,booleano,Indicador de valor fuera de límites IQR,Conservar; indicador descriptivo no predictor
+calculated_host_listings_count_atipico_IQR,booleano,Indicador de valor fuera de límites IQR,Conservar; indicador descriptivo no predictor
+availability_365_atipico_IQR,booleano,Indicador de valor fuera de límites IQR,Conservar; indicador descriptivo no predictor
